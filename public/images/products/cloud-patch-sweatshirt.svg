@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="48" x2="535" y2="698" gradientUnits="userSpaceOnUse"><stop stop-color="#e8e7f1"/><stop offset="1" stop-color="#c9c8df"/></linearGradient>
+    <linearGradient id="sweatshirt" x1="195" y1="187" x2="410" y2="574" gradientUnits="userSpaceOnUse"><stop stop-color="#8392b3"/><stop offset="1" stop-color="#626f91"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h600v750H0z"/><circle cx="482" cy="145" r="98" fill="#fff" fill-opacity=".28"/><circle cx="88" cy="614" r="129" fill="#fff" fill-opacity=".24"/>
+  <ellipse cx="300" cy="589" rx="147" ry="25" fill="#3a4562" fill-opacity=".17"/>
+  <path d="m224 201-78 49 48 103 39-22v216c0 14 11 25 25 25h84c14 0 25-11 25-25V331l39 22 48-103-78-49-37-13c-5 32-25 54-59 54s-54-22-59-54l-37 13Z" fill="url(#sweatshirt)" stroke="#596783" stroke-width="5" stroke-linejoin="round"/>
+  <path d="m256 191 44 43 44-43M256 191c4 32 20 51 44 51s40-19 44-51" stroke="#aab3ca" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M228 551h144" stroke="#adb5c9" stroke-width="8" stroke-linecap="round"/><path d="M185 278l28 64M415 342l28-64" stroke="#aab3ca" stroke-width="5" stroke-linecap="round"/>
+  <path d="M300 337c-17-22-51-9-49 18 2 20 29 38 49 52 20-14 47-32 49-52 2-27-32-40-49-18Z" fill="#e9d7cc"/><path d="M300 348v42M280 369h40" stroke="#fff8ef" stroke-width="5" stroke-linecap="round"/>
+</svg>

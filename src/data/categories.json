@@ -1,0 +1,5 @@
+[
+  { "id": "men", "slug": "men", "name": "Men" },
+  { "id": "women", "slug": "women", "name": "Women" },
+  { "id": "child", "slug": "child", "name": "Child" }
+]

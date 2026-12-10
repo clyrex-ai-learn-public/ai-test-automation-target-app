@@ -1,0 +1,4 @@
+[
+  { "id": "user-001", "name": "Alex Morgan", "email": "alex@example.com", "password": "summer2025" },
+  { "id": "user-002", "name": "Jamie Taylor", "email": "jamie@example.com", "password": "winter2025" }
+]
