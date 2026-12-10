@@ -1,0 +1,5 @@
+[
+  { "id": "summer", "slug": "summer", "name": "The Women's Edit", "description": "Easy, considered pieces made to move with you, wherever the day goes.", "featured": true, "theme": "sun" },
+  { "id": "winter", "slug": "winter", "name": "The Men's Edit", "description": "Modern layers and everyday essentials, thoughtfully put together.", "featured": true, "theme": "snow" },
+  { "id": "everyday", "slug": "everyday", "name": "Everyday Essentials", "description": "Well-made wardrobe favorites you'll reach for again and again.", "featured": false, "theme": "leaf" }
+]

@@ -1,13 +1,9 @@
-﻿# dependencies
 node_modules/
-
-# next.js build output
 .next/
 out/
-
-# environment variables
+coverage/
 .env*
-
-# logs & debug
+!.env.example
 npm-debug.log*
-.DS_Store
+yarn-debug.log*
+pnpm-debug.log*
